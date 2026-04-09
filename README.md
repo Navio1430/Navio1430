@@ -8,3 +8,6 @@
 <div display="flex" justify-content="space-between" align="center">
   <img src="https://komarev.com/ghpvc/?username=Navio1430&color=blueviolet"></a>
 </div>
+
+
+Interested in IT since 2017. Primarily focused on backend programming. I work with Business, Software Engineering, and DevOps. I most enjoy building scalable applications that require long-term planning. I also appreciate when everything is thoughtfully designed with security in mind.
