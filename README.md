@@ -10,4 +10,6 @@
 </div>
 
 
-Interested in IT since 2017. Primarily focused on backend programming. I work with Business, Software Engineering, and DevOps. I most enjoy building scalable applications that require long-term planning. I also appreciate when everything is thoughtfully designed with security in mind.
+Backend-focused engineer with an interest in IT since 2017. Experienced across business, software engineering, and DevOps, with a focus on scalable applications, long-term planning, and security-first architecture.
+
+Core areas: programming, AI automation, DevOps, publishing, video and graphics editing, advertising, and business analytics.
